@@ -1,0 +1,480 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Le conteneur principal */
+.container {
+    background-color: red;
+    width: 90%;
+    margin: 0 auto;
+    height: auto;
+    border: 1px solid black;
+    max-width: 1100px;
+}
+
+/* 3. Le pied de page */
+footer {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+/* 4. La barre de navigation */
+.main-nav {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 60px;
+    border: 1px solid black;
+}
+
+/* 5. La zone showcase */
+.showcase {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 60px;
+    border: 1px solid black;
+}
+
+.home-cards,
+.ruban,
+.follow,
+.links,
+.sub-footer,
+#bigData-intro {
+    background-color: #d3eaac;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+
+/* 1. Réinitialiser les marges et les espacements */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Le conteneur principal */
+.container {
+    background-color: white;
+    width: 90%;
+    margin: 0 auto;
+    height: auto;
+    border: none;
+    max-width: 1100px;
+}
+
+/* 3. La barre de navigation principale */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    height: 60px;
+    padding: 20px 0;
+    background-color: white;
+    font-size: 13px;
+}
+
+/* 4. Le logo */
+.main-nav .logo {
+    width: 110px;
+}
+
+/* 5. Le menu principal */
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    flex: 1;
+    margin-left: 20px;
+}
+
+/* 6. Espacement entre les éléments du menu */
+.main-nav ul li {
+    margin: 0 10px;
+}
+
+/* 7. Apparence des liens */
+.main-nav a {
+    color: #262626;
+    text-decoration: none;
+    padding-bottom: 2px;
+}
+
+/* 8. Apparence des liens au survol */
+.main-nav a:hover {
+    border-bottom: 2px solid black;
+}
+
+/* 9. Le corps de la page */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* 10. Les zones de l'étape 3 */
+.home-cards,
+.ruban,
+.follow,
+.links,
+.sub-footer,
+#bigData-intro {
+    background-color: #d3eaac;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+/* 11. La zone showcase */
+.showcase {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 60px;
+    border: 1px solid black;
+}
+
+/* 12. Le pied de page */
+footer {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+.showcase {
+    width: 100%;
+    height: 400px;
+
+    background-color: white;
+    background-image: url("../img/slide1.png");
+    background-position: center top;
+    background-size: 30%;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 50px;
+
+    margin-bottom: 20px;
+}
+
+
+/* 1. La grille des cartes */
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+
+    background-color: white;
+    width: auto;
+    height: auto;
+    border: none;
+}
+
+/* 2. Les images des cartes */
+.home-cards img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* 3. Les titres des cartes */
+.home-cards h3 {
+    margin-bottom: 5px;
+}
+
+/* 4. Les liens des cartes */
+.home-cards a {
+    display: inline-block;
+    color: #0067b8;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+/* 5. L'icône se décale au survol */
+.home-cards a:hover i {
+    margin-left: 10px;
+}
+
+
+/* =====================================
+   1. Réinitialisation générale
+   ===================================== */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* =====================================
+   2. Corps de la page
+   ===================================== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* =====================================
+   3. Conteneur principal
+   ===================================== */
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    height: auto;
+}
+
+/* =====================================
+   4. Barre de navigation
+   ===================================== */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    padding: 20px 0;
+    background-color: white;
+    font-size: 13px;
+}
+
+.main-nav .logo {
+    width: 110px;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin-left: 20px;
+}
+
+.main-nav ul li {
+    margin: 0 10px;
+}
+
+.main-nav a {
+    color: #262626;
+    text-decoration: none;
+    padding-bottom: 2px;
+}
+
+.main-nav a:hover {
+    border-bottom: 2px solid black;
+}
+
+/* =====================================
+   5. Showcase
+   ===================================== */
+.showcase {
+    width: 100%;
+    height: 400px;
+    background-color: white;
+
+    background-image: url("../img/slide1.png");
+    background-position: center top;
+    background-size: 30%;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 50px;
+
+    margin-bottom: 20px;
+}
+
+.showcase h2,
+.showcase p {
+    margin-bottom: 10px;
+}
+
+/* Bouton */
+.btn {
+    display: inline-block;
+    cursor: pointer;
+    border: 0;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #378ff5;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* Variante sombre */
+.dark {
+    color: white;
+}
+
+.dark .btn {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* =====================================
+   6. Grille des cartes — étape 6
+   ===================================== */
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+
+    background-color: white;
+    width: auto;
+    height: auto;
+    border: none;
+}
+
+/* Images des cartes */
+.home-cards img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* Titres */
+.home-cards h3 {
+    margin-bottom: 5px;
+}
+
+/* Liens */
+.home-cards a {
+    display: inline-block;
+    color: #0067b8;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+/* Icône décalée au survol */
+.home-cards a:hover i {
+    margin-left: 10px;
+}
+
+/* =====================================
+   7. Introduction Big Data
+   ===================================== */
+
+/* Étape 7 : section Big Data */
+#bigData-intro {
+    height: 350px;
+
+    background-image: url("../img/bigData.png");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    margin-bottom: 20px;
+    padding-bottom: 100px;
+
+    border: none;
+}
+
+/* Bloc de contenu à gauche */
+#bigData-intro .content {
+    width: 40%;
+    color: #262626;
+    padding-top: 50px;
+    padding-left: 30px;
+}
+
+/* Paragraphes */
+#bigData-intro p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+
+/* Étape 8 : grille des cartes Big Data */
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+    background-color: white;
+    width: auto;
+    height: auto;
+    border: none;
+}
+
+/* Images */
+.home-cards img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* Titres */
+.home-cards h3 {
+    margin-bottom: 5px;
+}
+
+/* Liens */
+.home-cards a {
+    display: inline-block;
+    color: #0067b8;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+/* Icône au survol */
+.home-cards a:hover i {
+    margin-left: 10px;
+}
+
+
+/* Étape 9 : Section ruban */
+
+.ruban {
+    width: 100%;
+    height: 350px;
+
+    background-color: #03254c;               /* fond sombre de secours au lieu du vert */
+    background-image: url("../img/carbon2.jpg");
+    background-size: cover;                  /* l'image remplit toute la zone */
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: none;
+}
+.ruban .content {
+    width: 55%;
+    color: white;
+    padding-top: 80px;
+    padding-left: 30px;
+}
+
+.ruban p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.ruban.dark .btn {
+    background-color: #03254c;
+    color: white;
+}

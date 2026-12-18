@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Le conteneur principal */
+.container {
+    background-color: red;
+    width: 90%;
+    margin: 0 auto;
+    height: auto;
+    border: 1px solid black;
+    max-width: 1100px;
+}
+
+/* 3. Le pied de page */
+footer {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+/* 4. La barre de navigation */
+.main-nav {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 60px;
+    border: 1px solid black;
+}
+
+/* 5. La zone showcase */
+.showcase {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 60px;
+    border: 1px solid black;
+}
+
+.home-cards,
+.ruban,
+.follow,
+.links,
+.sub-footer,
+#bigData-intro {
+    background-color: #d3eaac;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+
+/* 1. Réinitialiser les marges et les espacements */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Le conteneur principal */
+.container {
+    background-color: white;
+    width: 90%;
+    margin: 0 auto;
+    height: auto;
+    border: none;
+    max-width: 1100px;
+}
+
+/* 3. La barre de navigation principale */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    height: 60px;
+    padding: 20px 0;
+    background-color: white;
+    font-size: 13px;
+}
+
+/* 4. Le logo */
+.main-nav .logo {
+    width: 110px;
+}
+
+/* 5. Le menu principal */
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    flex: 1;
+    margin-left: 20px;
+}
+
+/* 6. Espacement entre les éléments du menu */
+.main-nav ul li {
+    margin: 0 10px;
+}
+
+/* 7. Apparence des liens */
+.main-nav a {
+    color: #262626;
+    text-decoration: none;
+    padding-bottom: 2px;
+}
+
+/* 8. Apparence des liens au survol */
+.main-nav a:hover {
+    border-bottom: 2px solid black;
+}
+
+/* 9. Le corps de la page */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: white;
+    color: black;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* 10. Les zones de l'étape 3 */
+.home-cards,
+.ruban,
+.follow,
+.links,
+.sub-footer,
+#bigData-intro {
+    background-color: #d3eaac;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+/* 11. La zone showcase */
+.showcase {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 60px;
+    border: 1px solid black;
+}
+
+/* 12. Le pied de page */
+footer {
+    background-color: #CCCCCC;
+    width: 100%;
+    height: 100px;
+    border: 1px solid black;
+}
+
+.showcase {
+    width: 100%;
+    height: 400px;
+
+    background-color: white;
+    background-image: url("../img/slide1.png");
+    background-position: center top;
+    background-size: 30%;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 50px;
+
+    margin-bottom: 20px;
+}
